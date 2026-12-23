@@ -1,0 +1,25 @@
+{
+  "sha256": "620826329e008b34f7575aba8609e3729c090c55c1bcde369a64f92026bf0d7b",
+  "samples": 4096,
+  "branches": {
+    "0": {
+      "count": 293,
+      "lines": 3880,
+      "checks": 5,
+      "interval_digest": "9c7318cd373b404733d752750627bae2ac0df34a17cdab1ed69b8416b78f41f0"
+    },
+    "1": {
+      "count": 308,
+      "lines": 4200,
+      "checks": 5,
+      "interval_digest": "fff3458f8d0ad22bfae038bad70b1f4c079fbf727b41f8592b082686c8b7291e"
+    },
+    "random": {
+      "count": 306,
+      "lines": 4172,
+      "checks": 5,
+      "interval_digest": "cd933d49a4c45add040153abb32be7a20c5acc621847acce9b440e48b07083de"
+    }
+  },
+  "extra_toffoli_budget": 46.720358020317754
+}
