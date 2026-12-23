@@ -10,7 +10,7 @@ p, a = base.p, base.a
 bits = a.bits
 
 
-def schedule(state, masks):
+def schedule(state, masks, *, on_stall=None):
     if any(m & 2047 for m in masks):
         return None
     q = state.copy()
@@ -39,6 +39,8 @@ def schedule(state, masks):
             if result is not None:
                 break
         else:
+            if on_stall is not None:
+                on_stall(len(steps))
             return None
         controls = list(bits((result >> offset) ^ (1 << pivot)))
         for j in controls:

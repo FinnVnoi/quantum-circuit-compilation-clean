@@ -35,7 +35,9 @@ class TestMeasurementBasis(unittest.TestCase):
         state = [0] * 129
         state[:3] = [170, 204, 240]
         state[17] = 128
-        self.assertIsNone(builder.schedule(state, [0] * 5))
+        stalls = []
+        self.assertIsNone(builder.schedule(state, [0] * 5, on_stall=stalls.append))
+        self.assertEqual(stalls, [81])
         self.assertIsNone(builder.schedule(state, [1, 0, 0, 0, 0]))
 
     def test_all_loaders(self):

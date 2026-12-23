@@ -1,0 +1,22 @@
+{
+  "2": {
+    "trials": 960,
+    "solvable": 115,
+    "repaired": 0,
+    "stalled_after": {
+      "9": 111,
+      "10": 4
+    }
+  },
+  "4": {
+    "trials": 2400,
+    "solvable": 786,
+    "repaired": 0,
+    "stalled_after": {
+      "8": 736,
+      "9": 37,
+      "7": 13
+    }
+  },
+  "unchanged_chemistry_members": 16
+}
