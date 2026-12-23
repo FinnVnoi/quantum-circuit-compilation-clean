@@ -1,0 +1,62 @@
+{
+  "2": {
+    "0": {
+      "trials": 200,
+      "solved": 4,
+      "stall_9": 4
+    },
+    "1": {
+      "trials": 200
+    },
+    "2": {
+      "trials": 200
+    },
+    "3": {
+      "trials": 200
+    },
+    "4": {
+      "trials": 200
+    },
+    "5": {
+      "trials": 200
+    },
+    "6": {
+      "trials": 200
+    }
+  },
+  "4": {
+    "0": {
+      "trials": 500,
+      "solved": 96,
+      "stall_8": 95,
+      "stall_9": 1
+    },
+    "1": {
+      "trials": 500,
+      "solved": 39,
+      "stall_8": 38,
+      "stall_9": 1
+    },
+    "2": {
+      "trials": 500,
+      "solved": 10,
+      "stall_8": 10
+    },
+    "3": {
+      "trials": 500,
+      "solved": 2,
+      "stall_8": 2
+    },
+    "4": {
+      "trials": 500,
+      "solved": 1,
+      "stall_8": 1
+    },
+    "5": {
+      "trials": 500
+    },
+    "6": {
+      "trials": 500
+    }
+  }
+}
