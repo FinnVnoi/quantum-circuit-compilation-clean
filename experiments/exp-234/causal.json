@@ -1,0 +1,172 @@
+{
+  "12012": {
+    "last_write": 12009,
+    "checkpoints": [
+      12012,
+      12016,
+      12026,
+      12030,
+      12035
+    ],
+    "mode": "1",
+    "rejected": true
+  },
+  "19566": {
+    "last_write": 19516,
+    "checkpoints": [
+      19566,
+      19549,
+      19537,
+      19524,
+      19673,
+      19687,
+      19701
+    ],
+    "mode": "1",
+    "rejected": true
+  },
+  "20053": {
+    "last_write": 20006,
+    "checkpoints": [
+      20053,
+      20046,
+      20030,
+      20017,
+      20011,
+      20113,
+      20124,
+      20138
+    ],
+    "mode": 239,
+    "rejected": true
+  },
+  "20353": {
+    "last_write": 20337,
+    "checkpoints": [
+      20353,
+      20351,
+      20349,
+      20341,
+      20407,
+      20456
+    ],
+    "mode": "1",
+    "rejected": true
+  },
+  "20593": {
+    "last_write": 20543,
+    "checkpoints": [
+      20593,
+      20591,
+      20589,
+      20581,
+      20559,
+      20658,
+      20696,
+      20700
+    ],
+    "mode": 257,
+    "rejected": true
+  },
+  "20900": {
+    "last_write": 20897,
+    "checkpoints": [
+      20900,
+      20899,
+      20914,
+      20970,
+      20985,
+      20996
+    ],
+    "mode": "1",
+    "rejected": true
+  },
+  "21509": {
+    "last_write": 20962,
+    "checkpoints": [
+      21509,
+      21519,
+      21528,
+      21544,
+      21465,
+      21553,
+      21569,
+      21578,
+      21587
+    ],
+    "mode": "1",
+    "rejected": true
+  },
+  "31258": {
+    "last_write": 31254,
+    "checkpoints": [
+      31258,
+      31284,
+      31285
+    ],
+    "mode": "1",
+    "rejected": true
+  },
+  "31266": {
+    "last_write": 31262,
+    "checkpoints": [
+      31266,
+      31284,
+      31285
+    ],
+    "mode": "1",
+    "rejected": true
+  },
+  "31274": {
+    "last_write": 31270,
+    "checkpoints": [
+      31274,
+      31284,
+      31285
+    ],
+    "mode": "1",
+    "rejected": true
+  },
+  "31287": {
+    "last_write": 31278,
+    "checkpoints": [
+      31287,
+      31285,
+      31284
+    ],
+    "mode": "1",
+    "rejected": true
+  },
+  "31303": {
+    "last_write": 31298,
+    "checkpoints": [
+      31303
+    ],
+    "mode": 236,
+    "rejected": true
+  },
+  "31313": {
+    "last_write": 31309,
+    "checkpoints": [
+      31313
+    ],
+    "mode": 242,
+    "rejected": true
+  },
+  "31321": {
+    "last_write": 31317,
+    "checkpoints": [
+      31321
+    ],
+    "mode": 236,
+    "rejected": true
+  },
+  "31329": {
+    "last_write": 31325,
+    "checkpoints": [
+      31329
+    ],
+    "mode": 236,
+    "rejected": true
+  }
+}
