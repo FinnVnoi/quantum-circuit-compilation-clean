@@ -1,0 +1,510 @@
+{
+  "1": {
+    "remaining": 0,
+    "repairable": false
+  },
+  "2": {
+    "remaining": 2,
+    "repairable": false
+  },
+  "3": {
+    "remaining": 0,
+    "repairable": false
+  },
+  "4": {
+    "remaining": 0,
+    "repairable": false
+  },
+  "5": {
+    "remaining": 2,
+    "repairable": true
+  },
+  "6": {
+    "remaining": 0,
+    "repairable": false
+  },
+  "7": {
+    "remaining": 6,
+    "repairable": false
+  },
+  "8": {
+    "remaining": 2,
+    "repairable": false
+  },
+  "9": {
+    "remaining": 0,
+    "repairable": false
+  },
+  "10": {
+    "remaining": 14,
+    "repairable": true
+  },
+  "11": {
+    "remaining": 0,
+    "repairable": true
+  },
+  "12": {
+    "remaining": 0,
+    "repairable": false
+  },
+  "13": {
+    "remaining": 6,
+    "repairable": false
+  },
+  "14": {
+    "remaining": 0,
+    "repairable": false
+  },
+  "15": {
+    "remaining": 2,
+    "repairable": false
+  },
+  "16": {
+    "remaining": 0,
+    "repairable": false
+  },
+  "17": {
+    "remaining": 2,
+    "repairable": false
+  },
+  "18": {
+    "remaining": 0,
+    "repairable": true
+  },
+  "19": {
+    "remaining": 6,
+    "repairable": true
+  },
+  "20": {
+    "remaining": 10,
+    "repairable": true
+  },
+  "21": {
+    "remaining": 0,
+    "repairable": true
+  },
+  "22": {
+    "remaining": 2,
+    "repairable": true
+  },
+  "23": {
+    "remaining": 0,
+    "repairable": true
+  },
+  "24": {
+    "remaining": 0,
+    "repairable": true
+  },
+  "25": {
+    "remaining": 6,
+    "repairable": false
+  },
+  "26": {
+    "remaining": 0,
+    "repairable": true
+  },
+  "27": {
+    "remaining": 2,
+    "repairable": true
+  },
+  "28": {
+    "remaining": 2,
+    "repairable": true
+  },
+  "29": {
+    "remaining": 0,
+    "repairable": false
+  },
+  "30": {
+    "remaining": 10,
+    "repairable": false
+  },
+  "31": {
+    "remaining": 0,
+    "repairable": false
+  },
+  "32": {
+    "remaining": 2,
+    "repairable": false
+  },
+  "33": {
+    "remaining": 0,
+    "repairable": true
+  },
+  "34": {
+    "remaining": 10,
+    "repairable": true
+  },
+  "35": {
+    "remaining": 0,
+    "repairable": true
+  },
+  "36": {
+    "remaining": 0,
+    "repairable": true
+  },
+  "37": {
+    "remaining": 6,
+    "repairable": true
+  },
+  "38": {
+    "remaining": 0,
+    "repairable": true
+  },
+  "39": {
+    "remaining": 2,
+    "repairable": true
+  },
+  "40": {
+    "remaining": 10,
+    "repairable": true
+  },
+  "41": {
+    "remaining": 0,
+    "repairable": true
+  },
+  "42": {
+    "remaining": 2,
+    "repairable": true
+  },
+  "43": {
+    "remaining": 0,
+    "repairable": true
+  },
+  "44": {
+    "remaining": 0,
+    "repairable": true
+  },
+  "45": {
+    "remaining": 2,
+    "repairable": true
+  },
+  "46": {
+    "remaining": 0,
+    "repairable": true
+  },
+  "47": {
+    "remaining": 6,
+    "repairable": true
+  },
+  "48": {
+    "remaining": 0,
+    "repairable": false
+  },
+  "49": {
+    "remaining": 6,
+    "repairable": false
+  },
+  "50": {
+    "remaining": 0,
+    "repairable": true
+  },
+  "51": {
+    "remaining": 2,
+    "repairable": true
+  },
+  "52": {
+    "remaining": 2,
+    "repairable": true
+  },
+  "53": {
+    "remaining": 0,
+    "repairable": true
+  },
+  "54": {
+    "remaining": 18,
+    "repairable": true
+  },
+  "55": {
+    "remaining": 0,
+    "repairable": true
+  },
+  "56": {
+    "remaining": 0,
+    "repairable": true
+  },
+  "57": {
+    "remaining": 2,
+    "repairable": false
+  },
+  "58": {
+    "remaining": 0,
+    "repairable": true
+  },
+  "59": {
+    "remaining": 6,
+    "repairable": true
+  },
+  "60": {
+    "remaining": 14,
+    "repairable": true
+  },
+  "61": {
+    "remaining": 0,
+    "repairable": false
+  },
+  "62": {
+    "remaining": 2,
+    "repairable": false
+  },
+  "63": {
+    "remaining": 0,
+    "repairable": false
+  },
+  "64": {
+    "remaining": 0,
+    "repairable": false
+  },
+  "65": {
+    "remaining": 10,
+    "repairable": true
+  },
+  "66": {
+    "remaining": 0,
+    "repairable": true
+  },
+  "67": {
+    "remaining": 2,
+    "repairable": true
+  },
+  "68": {
+    "remaining": 2,
+    "repairable": true
+  },
+  "69": {
+    "remaining": 0,
+    "repairable": true
+  },
+  "70": {
+    "remaining": 6,
+    "repairable": true
+  },
+  "71": {
+    "remaining": 0,
+    "repairable": true
+  },
+  "72": {
+    "remaining": 0,
+    "repairable": true
+  },
+  "73": {
+    "remaining": 2,
+    "repairable": true
+  },
+  "74": {
+    "remaining": 0,
+    "repairable": true
+  },
+  "75": {
+    "remaining": 10,
+    "repairable": true
+  },
+  "76": {
+    "remaining": 6,
+    "repairable": true
+  },
+  "77": {
+    "remaining": 0,
+    "repairable": true
+  },
+  "78": {
+    "remaining": 2,
+    "repairable": true
+  },
+  "79": {
+    "remaining": 0,
+    "repairable": true
+  },
+  "80": {
+    "remaining": 2,
+    "repairable": true
+  },
+  "81": {
+    "remaining": 0,
+    "repairable": true
+  },
+  "82": {
+    "remaining": 6,
+    "repairable": true
+  },
+  "83": {
+    "remaining": 0,
+    "repairable": true
+  },
+  "84": {
+    "remaining": 0,
+    "repairable": true
+  },
+  "85": {
+    "remaining": 15,
+    "repairable": true
+  },
+  "86": {
+    "remaining": 0,
+    "repairable": true
+  },
+  "87": {
+    "remaining": 2,
+    "repairable": true
+  },
+  "88": {
+    "remaining": 6,
+    "repairable": true
+  },
+  "89": {
+    "remaining": 0,
+    "repairable": true
+  },
+  "90": {
+    "remaining": 2,
+    "repairable": true
+  },
+  "91": {
+    "remaining": 0,
+    "repairable": true
+  },
+  "92": {
+    "remaining": 0,
+    "repairable": true
+  },
+  "93": {
+    "remaining": 2,
+    "repairable": true
+  },
+  "94": {
+    "remaining": 0,
+    "repairable": true
+  },
+  "95": {
+    "remaining": 14,
+    "repairable": true
+  },
+  "96": {
+    "remaining": 0,
+    "repairable": false
+  },
+  "97": {
+    "remaining": 2,
+    "repairable": true
+  },
+  "98": {
+    "remaining": 0,
+    "repairable": true
+  },
+  "99": {
+    "remaining": 15,
+    "repairable": true
+  },
+  "100": {
+    "remaining": 6,
+    "repairable": true
+  },
+  "101": {
+    "remaining": 0,
+    "repairable": true
+  },
+  "102": {
+    "remaining": 2,
+    "repairable": true
+  },
+  "103": {
+    "remaining": 0,
+    "repairable": true
+  },
+  "104": {
+    "remaining": 0,
+    "repairable": true
+  },
+  "105": {
+    "remaining": 14,
+    "repairable": true
+  },
+  "106": {
+    "remaining": 0,
+    "repairable": true
+  },
+  "107": {
+    "remaining": 2,
+    "repairable": true
+  },
+  "108": {
+    "remaining": 2,
+    "repairable": true
+  },
+  "109": {
+    "remaining": 0,
+    "repairable": true
+  },
+  "110": {
+    "remaining": 6,
+    "repairable": true
+  },
+  "111": {
+    "remaining": 0,
+    "repairable": true
+  },
+  "112": {
+    "remaining": 6,
+    "repairable": false
+  },
+  "113": {
+    "remaining": 0,
+    "repairable": false
+  },
+  "114": {
+    "remaining": 2,
+    "repairable": true
+  },
+  "115": {
+    "remaining": 0,
+    "repairable": true
+  },
+  "116": {
+    "remaining": 0,
+    "repairable": true
+  },
+  "117": {
+    "remaining": 2,
+    "repairable": true
+  },
+  "118": {
+    "remaining": 0,
+    "repairable": true
+  },
+  "119": {
+    "remaining": 10,
+    "repairable": true
+  },
+  "120": {
+    "remaining": 2,
+    "repairable": true
+  },
+  "121": {
+    "remaining": 0,
+    "repairable": false
+  },
+  "122": {
+    "remaining": 6,
+    "repairable": true
+  },
+  "123": {
+    "remaining": 0,
+    "repairable": true
+  },
+  "124": {
+    "remaining": 0,
+    "repairable": true
+  },
+  "125": {
+    "remaining": 10,
+    "repairable": false
+  },
+  "126": {
+    "remaining": 0,
+    "repairable": false
+  },
+  "127": {
+    "remaining": 2,
+    "repairable": false
+  }
+}

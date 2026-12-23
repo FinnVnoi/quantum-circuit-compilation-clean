@@ -1,0 +1,67 @@
+CX q23 q33
+CX q24 q33
+CX q25 q33
+CX q26 q33
+CX q28 q33
+CX q30 q33
+CX q23 q30
+CX q28 q29
+CX q22 q29
+CX q22 q25
+CX q23 q25
+CX q22 q26
+CX q23 q26
+HMR q28 b0
+CZ q30 q29 if b0
+CZ q30 q26 if b0
+Z q29 if b0
+CZ q29 q25 if b0
+Z q26 if b0
+HMR q22 b0
+CZ q30 q29 if b0
+CZ q30 q26 if b0
+Z q26 if b0
+HMR q23 b0
+Z q30 if b0
+CZ q30 q26 if b0
+Z q26 if b0
+CX q12 q32
+CX q14 q32
+CX q16 q32
+CX q18 q32
+CX q26 q33
+CX q29 q33
+CSWAP q33 q7 q11
+CSWAP q33 q6 q10
+CX q24 q33
+CX q25 q33
+CX q26 q33
+CX q29 q33
+CX q30 q33
+CSWAP q33 q5 q9
+CSWAP q33 q4 q8
+CX q26 q33
+CX q29 q33
+CSWAP q33 q9 q11
+CSWAP q33 q8 q10
+CSWAP q33 q5 q7
+CSWAP q33 q4 q6
+CX q30 q33
+CSWAP q33 q0 q2
+CSWAP q33 q1 q3
+CX q24 q33
+CX q25 q33
+CX q26 q33
+CX q30 q33
+CCX q33 q0 q2
+CCX q33 q1 q3
+CX q24 q33
+CX q25 q33
+CX q26 q33
+CX q29 q33
+CCX q33 q2 q0
+CCX q33 q3 q1
+CX q24 q33
+CX q25 q33
+CX q26 q33
+CX q30 q33
