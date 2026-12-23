@@ -2,11 +2,12 @@
 id: exp-229
 title: Measure combinations of encoded chemistry wires
 task: dfthcsos
-status: pending
+status: complete
+result: Kaggle 60327337 scored 33.54929. Local GM 33.54925.
 date: 2026-12-23
 ---
 
-[Submission 60327337](submission.json) establishes a separate benchmark for the full XOR specification. The public 33.88501 archives have [alternate-word counterexamples](../exp-226/README.md). Kaggle accepted the upload and had no public score at the first poll.
+[Submission 60327337](submission.json) establishes a separate benchmark for the full XOR specification. The public 33.88501 archives have [alternate-word counterexamples](../exp-226/README.md). Kaggle scored **33.54929**, about 0.000041 above the local projection. The December 23 leaderboard snapshot after scoring showed the team at 225 of 5473 with its earlier 33.88501. First place scored 37.02816.
 
 ## Method
 
