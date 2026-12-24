@@ -18,7 +18,7 @@ if (-not (Test-Path -LiteralPath $kaggle)) {
     $kaggle = (Get-Command kaggle -ErrorAction Stop).Source
 }
 
-$submissions = & $kaggle competitions submissions -c $Competition --format json 2>$null | ConvertFrom-Json
+$oldErrorActionPreference = $ErrorActionPreference`n$ErrorActionPreference = "Continue"`n$submissionJson = & $kaggle competitions submissions -c $Competition --format json 2>$null`n$ErrorActionPreference = $oldErrorActionPreference`n$submissions = $submissionJson | ConvertFrom-Json
 $sha256 = (Get-FileHash -Algorithm SHA256 -LiteralPath $candidatePath).Hash.ToLowerInvariant()
 $duplicate = $submissions | Where-Object { $_.description -like "*$sha256*" }
 if ($duplicate) {
@@ -34,5 +34,6 @@ $fullMessage = "$Message; archive_sha256=$sha256"
 if ($LASTEXITCODE -ne 0) {
     throw "Kaggle submission command failed with exit code $LASTEXITCODE"
 }
+
 
 
