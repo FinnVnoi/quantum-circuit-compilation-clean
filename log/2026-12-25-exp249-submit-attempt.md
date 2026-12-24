@@ -14,3 +14,9 @@
 - Used Kaggle CLI 2.2.6 directly.
 - Upload completed, then CreateSubmission returned HTTP 400 again.
 - No submission ref or score was created.
+
+## Additional verification
+- Kaggle CLI 2.2.6 debug retry also failed at `CreateSubmission` with HTTP 400.
+- No new submission ref appeared in the submissions list.
+- Public leaderboard snapshot remains Top 1 `37.85711`.
+- Candidate remains ready and is not re-uploaded again in this turn.
