@@ -1,0 +1,10 @@
+{
+  "submission_ref": "60401238",
+  "status": "PENDING",
+  "projected_gm": 33.95311,
+  "archive_sha256": "3421bb1307b9d5b32307722735a4dc8696df59a77cac5948b3ebaeaa07c946b1",
+  "invsqrt_sha256": "5eb4925375434a3bf28f44df8204cc1589dc1be110dcc475668209fa9302dae4",
+  "dqi_sha256": "e00da566299216a372e6b42a43ab6b503a93b694082234d1f8cdf17cd3baa60b",
+  "chemistry_sha256": "8d34195ef50214b21b41e5354f672a7137c68cfdbe1586127e014976dca7baba",
+  "local_chemistry_score": 243995920.05198225
+}
