@@ -18,7 +18,11 @@ if (-not (Test-Path -LiteralPath $kaggle)) {
     $kaggle = (Get-Command kaggle -ErrorAction Stop).Source
 }
 
-$oldErrorActionPreference = $ErrorActionPreference$([Environment]::NewLine)$ErrorActionPreference = "Continue"$([Environment]::NewLine)$submissionJson = & $kaggle competitions submissions -c $Competition --format json 2>$null$([Environment]::NewLine)$ErrorActionPreference = $oldErrorActionPreference$([Environment]::NewLine)$submissions = $submissionJson | ConvertFrom-Json
+$oldErrorActionPreference = $ErrorActionPreference
+$ErrorActionPreference = "Continue"
+$submissionJson = & $kaggle competitions submissions -c $Competition --format json 2>$null
+$ErrorActionPreference = $oldErrorActionPreference
+$submissions = $submissionJson | ConvertFrom-Json
 $sha256 = (Get-FileHash -Algorithm SHA256 -LiteralPath $candidatePath).Hash.ToLowerInvariant()
 $duplicate = $submissions | Where-Object { $_.description -like "*$sha256*" }
 if ($duplicate) {

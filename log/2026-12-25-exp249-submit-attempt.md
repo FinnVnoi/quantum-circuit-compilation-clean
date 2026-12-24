@@ -20,3 +20,9 @@
 - No new submission ref appeared in the submissions list.
 - Public leaderboard snapshot remains Top 1 `37.85711`.
 - Candidate remains ready and is not re-uploaded again in this turn.
+
+## Controlled retry after script fix
+- Guard successfully parsed the submissions list.
+- Archive upload completed with the corrected CLI path.
+- Kaggle again returned HTTP 400 from `CreateSubmission`.
+- No submission ref or score was created.
