@@ -9,3 +9,8 @@
 - Submission ref: none
 - Official score: none
 - Decision: do not retry duplicate upload until Kaggle API behavior changes
+
+## CLI 2.2.6 retry
+- Used Kaggle CLI 2.2.6 directly.
+- Upload completed, then CreateSubmission returned HTTP 400 again.
+- No submission ref or score was created.

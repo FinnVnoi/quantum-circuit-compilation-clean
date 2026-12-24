@@ -13,7 +13,7 @@ if (-not (Test-Path -LiteralPath $candidatePath -PathType Leaf)) {
     throw "Candidate archive not found: $candidatePath"
 }
 
-$kaggle = "C:\Users\Administrator\AppData\Local\Python\pythoncore-3.14-64\Scripts\kaggle.exe"
+$kaggle = "C:\\Users\\Administrator\\AppData\\Roaming\\Python\\Python312\\Scripts\\kaggle.exe"
 if (-not (Test-Path -LiteralPath $kaggle)) {
     $kaggle = (Get-Command kaggle -ErrorAction Stop).Source
 }
@@ -34,3 +34,4 @@ $fullMessage = "$Message; archive_sha256=$sha256"
 if ($LASTEXITCODE -ne 0) {
     throw "Kaggle submission command failed with exit code $LASTEXITCODE"
 }
+
