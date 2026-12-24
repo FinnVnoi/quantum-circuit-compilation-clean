@@ -2,13 +2,11 @@
 id: exp-244
 title: Track c003 DQI V23 submission
 task: portfolio
-status: pending
-result: Submission 60398584 remains pending. Projected GM 33.95311.
+status: complete
+result: Submission 60398584 scored 33.85737, below the 33.94667 champion.
 date: 2026-12-24
 ---
 
-Kaggle shows a new team submission `60398584` with description `exp-c003 DQI e00da566 (Lavrentev V23), invsqrt 064a11bf, chemistry c51abff3; official verifiers PASS, projected 33.95311`.
+Kaggle submission `60398584` used DQI `e00da566` with the exp331 inverse and chemistry components. The official result is `SubmissionStatus.COMPLETE` with public score `33.85737`. The projected GM `33.95311` did not hold, so this DQI variant is rejected as a champion.
 
-This changes only the DQI component relative to exp-243. The inverse and chemistry are the byte-exact exp331 components. The official leaderboard score is still pending at the time of this record, so no score is claimed yet.
-
-Follow-up polls on December 24 continued to report `SubmissionStatus.PENDING` for both 60398584 and the separate chemistry refresh 60398704. No additional submission was made.
+The separate chemistry refresh `60398704` remains pending. No duplicate submission was made.

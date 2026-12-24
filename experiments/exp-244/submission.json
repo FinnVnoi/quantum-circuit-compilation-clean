@@ -1,6 +1,7 @@
 {
   "submission_ref": "60398584",
-  "status": "PENDING",
+  "status": "COMPLETE",
+  "public_score": 33.85737,
   "projected_gm": 33.95311,
   "dqi_sha256": "e00da566",
   "invsqrt_sha256": "064a11bf",
