@@ -1,0 +1,11 @@
+{
+  "submission_ref": "60396723",
+  "public_score": 33.94667,
+  "source_notebook": "gatewood/how-to-hit-33-94667-quantum-exact-lab",
+  "invsqrt_sha256": "064a11bfb481ac0cfb3edc58b718b83d3b5194c1b5b1aaff5d2207570f2d6beb",
+  "dqi_sha256": "f49a11922191ac96babec2aff5e42f61efa242c877b688cd8ce1cdfeb6e23170",
+  "chemistry_npz_sha256": "0fd9ad9c1d4ad2d4a29a2347d23c9231e0cbb806f90de6d29512e3166f3d3881",
+  "inverse_score": 58597.438634510036,
+  "dqi_score": 304591841522.0662,
+  "chemistry_score": 243995920.0541506
+}
