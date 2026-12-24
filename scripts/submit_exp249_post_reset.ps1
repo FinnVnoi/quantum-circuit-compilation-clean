@@ -1,13 +1,13 @@
 param(
   [string]$Candidate = "experiments/exp-249/submission.zip",
   [string]$Message = "exp249 champion DQI f49a1192 + J5 chemistry 8d34195e + LP2 invsqrt 5eb49253",
-  [datetime]$RetryAfterUtc = [datetime]::Parse("2026-12-25T00:05:00Z")
+  [DateTimeOffset]$RetryAfterUtc = [DateTimeOffset]::Parse("2026-12-25T00:05:00Z").ToUniversalTime()
 )
 $ErrorActionPreference = "Stop"
 $repo = Split-Path -Parent $PSScriptRoot
 Set-Location $repo
-while ([datetime]::UtcNow -lt $RetryAfterUtc) {
-  $seconds = [int]([math]::Ceiling(($RetryAfterUtc - [datetime]::UtcNow).TotalSeconds))
+while ([DateTimeOffset]::UtcNow -lt $RetryAfterUtc) {
+  $seconds = [int]([math]::Ceiling(($RetryAfterUtc - [DateTimeOffset]::UtcNow).TotalSeconds))
   Start-Sleep -Seconds ([math]::Min(300, [math]::Max(1, $seconds)))
 }
 $logPath = "log/exp249-post-reset-submit.log"
@@ -32,3 +32,4 @@ try {
   "[$([datetime]::UtcNow.ToString('o'))] failed: $($_.Exception.Message)" | Add-Content $logPath
   exit 1
 }
+
