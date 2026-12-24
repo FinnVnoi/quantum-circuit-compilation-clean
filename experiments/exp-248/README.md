@@ -20,3 +20,4 @@ Local evidence
 
 - Chemistry verifier passed all 78,016 shots with score `243995920.05198225`, 3,217 Toffoli per pass, 405 qubits.
 - Kaggle submission `60401238` is pending. The source notebook projects GM `33.95311`, but this is not an official score until Kaggle returns `COMPLETE` and `publicScore`.
+- Inverse local verifier passed `max_x=256`, one shot per x. Score `57319.97256`, 23,875 operations, SHA matches the pinned LP2 artifact.
