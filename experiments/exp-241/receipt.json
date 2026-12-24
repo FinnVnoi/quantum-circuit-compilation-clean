@@ -1,0 +1,11 @@
+{
+  "gm": 33.94354586393499,
+  "invsqrt_sha256": "064a11bfb481ac0cfb3edc58b718b83d3b5194c1b5b1aaff5d2207570f2d6beb",
+  "dqi_sha256": "8cc4841a1d999a3699f7d94ea2d53d529ba471c0891ceec9b8a76c24bd14f331",
+  "chemistry_npz_sha256": "c51abff3caf0990fb15321a042ac9dd2abde6b84297b7da042033d7dbe216272",
+  "inverse_score": 58597.438634510036,
+  "chemistry_score": 243995920.0541506,
+  "chemistry_toffoli_per_pass": 3217,
+  "public_leaderboard": 33.94354,
+  "source_notebook": "goodpjw2008/qcc-past-the-one-norm-kink-lb-33-9435"
+}
