@@ -1,9 +1,6 @@
 {
   "status": "READY_UNSUBMITTED",
-  "archive_sha256": "8d2059c4fb52e6016c5b3ab5bc7e2643801f213e4e3a37641efa99d15c5e5427",
-  "invsqrt_sha256": "5eb4925375434a3bf28f44df8204cc1589dc1be110dcc475668209fa9302dae4",
-  "dqi_sha256": "f49a11922191ac96babec2aff5e42f61efa242c877b688cd8ce1cdfeb6e23170",
-  "chemistry_sha256": "8d34195ef50214b21b41e5354f672a7137c68cfdbe1586127e014976dca7baba",
   "submission_ref": null,
-  "submit_error": "HTTP 400 Bad Request from Kaggle CreateSubmission"
+  "submit_error": "HTTP 400 Bad Request from Kaggle CreateSubmission on retry",
+  "archive_sha256": "8d2059c4fb52e6016c5b3ab5bc7e2643801f213e4e3a37641efa99d15c5e5427"
 }
