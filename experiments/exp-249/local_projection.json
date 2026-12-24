@@ -1,0 +1,8 @@
+{
+  "local_geometric_mean": 34.19385727811237,
+  "invsqrt_cost": 57319.97256128377,
+  "dqi_cost": 304591841522.0662,
+  "chemistry_cost": 243995920.05198225,
+  "official_score": null,
+  "submission_ref": null
+}
