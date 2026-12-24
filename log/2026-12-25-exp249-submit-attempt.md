@@ -1,0 +1,11 @@
+# exp249 submission attempt
+
+- UTC date: 2026-12-25
+- Candidate: `experiments/exp-249/submission.zip`
+- Archive SHA-256: `8d2059c4fb52e6016c5b3ab5bc7e2643801f213e4e3a37641efa99d15c5e5427`
+- Command: `scripts/submit_candidate.ps1`
+- Upload: completed successfully
+- Kaggle result: `400 Client Error` during `CreateSubmission`
+- Submission ref: none
+- Official score: none
+- Decision: do not retry duplicate upload until Kaggle API behavior changes
