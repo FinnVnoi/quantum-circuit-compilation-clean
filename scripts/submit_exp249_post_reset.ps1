@@ -1,0 +1,24 @@
+param(
+  [string]$Candidate = "experiments/exp-249/submission.zip",
+  [string]$Message = "exp249 champion DQI f49a1192 + J5 chemistry 8d34195e + LP2 invsqrt 5eb49253",
+  [datetime]$RetryAfterUtc = [datetime]::Parse("2026-12-25T00:05:00Z")
+)
+$ErrorActionPreference = "Stop"
+$repo = Split-Path -Parent $PSScriptRoot
+Set-Location $repo
+while ([datetime]::UtcNow -lt $RetryAfterUtc) {
+  $seconds = [int]([math]::Ceiling(($RetryAfterUtc - [datetime]::UtcNow).TotalSeconds))
+  Start-Sleep -Seconds ([math]::Min(300, [math]::Max(1, $seconds)))
+}
+$logPath = "log/exp249-post-reset-submit.log"
+"[$([datetime]::UtcNow.ToString('o'))] retry started" | Set-Content $logPath
+try {
+  & "$PSScriptRoot/submit_candidate.ps1" -Candidate $Candidate -Message $Message *>> $logPath
+  $rows = & "C:\Users\Administrator\AppData\Roaming\Python\Python312\Scripts\kaggle.exe" competitions submissions -c google-verifiable-quantum-circuit-compilation --format json 2>> $logPath | ConvertFrom-Json
+  $hit = $rows | Where-Object { $_.description -like "*archive_sha256=*" } | Select-Object -First 1
+  if ($hit) { $hit | ConvertTo-Json -Depth 5 | Set-Content experiments/exp-249/submission.json }
+  "[$([datetime]::UtcNow.ToString('o'))] completed" | Add-Content $logPath
+} catch {
+  "[$([datetime]::UtcNow.ToString('o'))] failed: $($_.Exception.Message)" | Add-Content $logPath
+  exit 1
+}
