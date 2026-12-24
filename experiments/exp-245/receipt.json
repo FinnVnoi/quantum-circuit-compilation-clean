@@ -1,0 +1,8 @@
+{
+  "source_notebook": "alexchilton/33-95-lb-which-circuits-survive-private-salt",
+  "invsqrt_sha256": "064a11bfb481ac0cfb3edc58b718b83d3b5194c1b5b1aaff5d2207570f2d6beb",
+  "dqi_sha256": "f49a11922191ac96babec2aff5e42f61efa242c877b688cd8ce1cdfeb6e23170",
+  "chemistry_npz_sha256": "87e0795bfbfb6a4dd99947a3ecfb064c380da100f69af1dae5e4c7464fc36b54",
+  "chemistry_score_one_shot": 243995920.05102694,
+  "status": "not_submitted"
+}
