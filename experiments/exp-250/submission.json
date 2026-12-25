@@ -1,9 +1,9 @@
-{
-  "status": "READY_UNSUBMITTED",
-  "submission_ref": null,
-  "archive_sha256": "ec8b1d1d12f98de103885d516dfecdf355d451c841b1b45edf40569fcd8c869f",
-  "invsqrt_sha256": "5eb4925375434a3bf28f44df8204cc1589dc1be110dcc475668209fa9302dae4",
-  "dqi_sha256": "f49a11922191ac96babec2aff5e42f61efa242c877b688cd8ce1cdfeb6e23170",
-  "chemistry_sha256": "0fd9ad9c1d4ad2d4a29a2347d23c9231e0cbb806f90de6d29512e3166f3d3881",
-  "submit_error": "HTTP 400 Bad Request from Kaggle CreateSubmission"
+﻿{
+    "ref":  60417717,
+    "fileName":  "submission.zip",
+    "date":  "2026-12-25T00:45:32.740000",
+    "description":  "exp250 LP2 inverse 5eb49253 + champion DQI f49a1192 + champion chemistry 0fd9ad9c; archive_sha256=ec8b1d1d12f98de103885d516dfecdf355d451c841b1b45edf40569fcd8c869f",
+    "status":  "SubmissionStatus.COMPLETE",
+    "publicScore":  "33.94667",
+    "privateScore":  ""
 }
