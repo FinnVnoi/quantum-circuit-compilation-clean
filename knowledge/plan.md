@@ -73,3 +73,11 @@ Exp-167 downloaded `heliosli/qcc-verified-circuits` and verified its `invsqrt.km
 - Exp-173 adaptive inverse cleanup failed phase verification at x=9 with a 0.5-turn error. The proposed flag reuse cannot be used without a corrected phase derivation. No circuit retained.
 
 - Exp-174 full-domain verified public V6 inverse 5091a7c4 with all 3,133,452 inputs and batch-size 4. Score 59,855.325315469345. With exp-171 DQI and exp-169 chemistry, projected GM is 33.68482614.
+
+## 2026-12-25 official frontier refresh
+
+- Official champion: **33.94667**, reproduced by Kaggle submission `60426655`.
+- Top-1 snapshot: **37.85711**, gap **3.91044**.
+- Champion components: inverse `064a11bf`, DQI `f49a1192`, chemistry `0fd9ad9c`.
+- Recent public artifacts were audited through the Pablo verified atlas, Black Cat portfolio, own-QV2 r51p, and the f49 packaging kernel. None supplied a new component with a lower verified private-salt cost.
+- The build and submission queue remains closed. Reopen only for a component hash outside this set with an official verifier receipt, multi-salt evidence, and a projected complete-portfolio score above 33.94667.
