@@ -1,10 +1,9 @@
-{
-  "status": "READY_UNSUBMITTED",
-  "archive_sha256": "215ae1f6dea2a4244f414c3609db304bdf11d273c51e1df32b36f5669f56bec6",
-  "invsqrt_sha256": "064a11bfb481ac0cfb3edc58b718b83d3b5194c1b5b1aaff5d2207570f2d6beb",
-  "dqi_sha256": "deb7a17330835acbc50c41bf4ee77fc30219951295eaf0f4fe14994848bde115",
-  "chemistry_sha256": "0fd9ad9c1d4ad2d4a29a2347d23c9231e0cbb806f90de6d29512e3166f3d3881",
-  "dqi_score": 304503632507.7322,
-  "dqi_value_errors": 0,
-  "dqi_phase_errors": 0
+﻿{
+    "ref":  60424827,
+    "fileName":  "submission.zip",
+    "date":  "2026-12-25T03:40:46.793000",
+    "description":  "exp252 new zero-error DQI deb7a173 + champion inverse 064a11bf + chemistry 0fd9ad9c; archive_sha256=215ae1f6dea2a4244f414c3609db304bdf11d273c51e1df32b36f5669f56bec6",
+    "status":  "SubmissionStatus.COMPLETE",
+    "publicScore":  "33.89501",
+    "privateScore":  ""
 }
