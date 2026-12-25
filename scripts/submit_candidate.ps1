@@ -23,7 +23,9 @@ $ErrorActionPreference = "Continue"
 $submissionJson = & $kaggle competitions submissions -c $Competition --format json 2>$null
 $ErrorActionPreference = $oldErrorActionPreference
 $submissions = $submissionJson | ConvertFrom-Json
-$sha256 = (Get-FileHash -Algorithm SHA256 -LiteralPath $candidatePath).Hash.ToLowerInvariant()
+$sha256 = ([System.BitConverter]::ToString(
+    [System.Security.Cryptography.SHA256]::Create().ComputeHash([System.IO.File]::ReadAllBytes($candidatePath))
+  ) -replace '-', '').ToLowerInvariant()
 $duplicate = $submissions | Where-Object { $_.description -like "*$sha256*" }
 if ($duplicate) {
     throw "Candidate archive hash already appears in a submission description: $sha256"

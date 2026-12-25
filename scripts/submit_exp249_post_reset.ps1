@@ -14,7 +14,9 @@ $logPath = "log/exp249-post-reset-submit.log"
 "[$([datetime]::UtcNow.ToString('o'))] retry started" | Set-Content $logPath
 try {
   & "$PSScriptRoot/submit_candidate.ps1" -Candidate $Candidate -Message $Message *>> $logPath
-  $sha = (Get-FileHash -Algorithm SHA256 -LiteralPath $Candidate).Hash.ToLowerInvariant()
+  $sha = ([System.BitConverter]::ToString(
+      [System.Security.Cryptography.SHA256]::Create().ComputeHash([System.IO.File]::ReadAllBytes((Join-Path $repo $Candidate)))
+    ) -replace '-', '').ToLowerInvariant()
   $kaggle = "C:\Users\Administrator\AppData\Roaming\Python\Python312\Scripts\kaggle.exe"
   for ($attempt = 0; $attempt -lt 180; $attempt++) {
     $raw = & $kaggle competitions submissions -c google-verifiable-quantum-circuit-compilation --format json 2>$null
