@@ -11,7 +11,18 @@ $deadline = [DateTimeOffset]::UtcNow.AddMinutes($MaxMinutes)
 "[$([DateTime]::UtcNow.ToString('o'))] monitoring ref=$Ref" | Add-Content $log
 while([DateTimeOffset]::UtcNow -lt $deadline) {
   try {
-    $raw = & $kaggle competitions submissions -c google-verifiable-quantum-circuit-compilation --format json 2>$null
+    $psi = [System.Diagnostics.ProcessStartInfo]::new()
+    $psi.FileName = $kaggle
+    $psi.Arguments = 'competitions submissions -c google-verifiable-quantum-circuit-compilation --format json'
+    $psi.UseShellExecute = $false
+    $psi.RedirectStandardOutput = $true
+    $psi.RedirectStandardError = $true
+    $proc = [System.Diagnostics.Process]::new()
+    $proc.StartInfo = $psi
+    [void]$proc.Start()
+    $raw = $proc.StandardOutput.ReadToEnd()
+    [void]$proc.StandardError.ReadToEnd()
+    $proc.WaitForExit()
     $payload = ($raw -join [Environment]::NewLine)
     $jsonStart = $payload.IndexOf('[')
     if($jsonStart -lt 0) { throw "Kaggle returned no JSON array" }
