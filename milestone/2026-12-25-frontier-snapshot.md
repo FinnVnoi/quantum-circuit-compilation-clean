@@ -1,6 +1,6 @@
 # Frontier snapshot — 2026-12-25
 
-- Official team best: **33.94667**, submission `60396723`.
+- Official team best: **33.94667**, reproduced by submission `60426655`.
 - Current competition user rank: **282**.
 - Top-1 leaderboard score: **37.85711**.
 - Gap to top 1: **3.91044** points.
@@ -11,3 +11,9 @@
 Decision
 
 Stop repeating public component mixes until a genuinely new scored component or a working Kaggle submission slot appears. The next optimization target is an artifact outside the 33.94667 public frontier, with a full receipt and independent verifier evidence.
+
+
+## Reproducibility update
+
+Submission 60426655 used the exact exp-243 archive and returned COMPLETE at **33.94667**. This confirms the champion archive is reproducible on Kaggle.
+
