@@ -1,11 +1,13 @@
 {
   "submission_ref": "60426655",
-  "status": "PENDING",
+  "status": "COMPLETE",
+  "public_score": 33.94667,
   "artifact": "experiments/exp-243/submission.zip",
   "archive_sha256": "aeb4a9650b2167e71a88c00c2dc7313d9d256e86bc66aecdda04f254de70f25f",
   "components": {
     "inverse_sha256": "064a11bfb481ac0cfb3edc58b718b83d3b5194c1b5b1aaff5d2207570f2d6beb",
     "dqi_sha256": "f49a11922191ac96babec2aff5e42f61efa242c877b688cd8ce1cdfeb6e23170",
     "chemistry_sha256": "0fd9ad9c1d4ad2d4a29a2347d23c9231e0cbb806f90de6d29512e3166f3d3881"
-  }
+  },
+  "verification": "Champion re-submit reproduced the official score exactly."
 }
