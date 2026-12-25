@@ -1,9 +1,9 @@
-﻿{
-    "ref":  60417717,
-    "fileName":  "submission.zip",
-    "date":  "2026-12-25T00:45:32.740000",
-    "description":  "exp250 LP2 inverse 5eb49253 + champion DQI f49a1192 + champion chemistry 0fd9ad9c; archive_sha256=ec8b1d1d12f98de103885d516dfecdf355d451c841b1b45edf40569fcd8c869f",
-    "status":  "SubmissionStatus.COMPLETE",
-    "publicScore":  "33.94667",
-    "privateScore":  ""
+{
+  "ref": 60417717,
+  "fileName": "submission.zip",
+  "date": "2026-12-25T00:45:32.74",
+  "description": "exp250 LP2 inverse 5eb49253 + champion DQI f49a1192 + champion chemistry 0fd9ad9c; archive_sha256=ec8b1d1d12f98de103885d516dfecdf355d451c841b1b45edf40569fcd8c869f",
+  "status": "SubmissionStatus.COMPLETE",
+  "publicScore": "33.94667",
+  "privateScore": ""
 }
