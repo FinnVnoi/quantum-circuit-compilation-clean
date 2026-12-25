@@ -1,18 +1,34 @@
-[2026-12-25T01:01:58.4290431Z] monitoring ref=60417717
-[2026-12-25T01:01:59.4906170Z] status=SubmissionStatus.PENDING public=
-[2026-12-25T01:03:00.5682344Z] status=SubmissionStatus.PENDING public=
-[2026-12-25T01:04:02.2591027Z] status=SubmissionStatus.PENDING public=
-[2026-12-25T01:05:03.3181006Z] status=SubmissionStatus.PENDING public=
-[2026-12-25T01:06:04.9795055Z] status=SubmissionStatus.PENDING public=
-[2026-12-25T01:07:05.9818362Z] status=SubmissionStatus.PENDING public=
-[2026-12-25T01:08:07.6765016Z] status=SubmissionStatus.PENDING public=
-[2026-12-25T01:09:08.7852784Z] status=SubmissionStatus.PENDING public=
-[2026-12-25T01:10:09.8267513Z] status=SubmissionStatus.PENDING public=
-[2026-12-25T01:11:11.0119839Z] status=SubmissionStatus.PENDING public=
-[2026-12-25T01:12:12.7368262Z] status=SubmissionStatus.PENDING public=
-[2026-12-25T01:13:14.7301989Z] status=SubmissionStatus.PENDING public=
-[2026-12-25T01:14:16.0531425Z] status=SubmissionStatus.PENDING public=
-[2026-12-25T01:15:17.1187727Z] status=SubmissionStatus.PENDING public=
-[2026-12-25T01:16:18.2289761Z] status=SubmissionStatus.PENDING public=
-[2026-12-25T01:17:19.2547860Z] status=SubmissionStatus.PENDING public=
-[2026-12-25T01:18:20.2579906Z] status=SubmissionStatus.COMPLETE public=33.94667
+[2026-12-25T00:45:41.9327031Z] monitoring ref=60417717
+[2026-12-25T00:45:42.9790047Z] status=SubmissionStatus.PENDING public= private=
+[2026-12-25T00:46:44.1670773Z] status=SubmissionStatus.PENDING public= private=
+[2026-12-25T00:47:49.2415913Z] status=SubmissionStatus.PENDING public= private=
+[2026-12-25T00:48:50.5547228Z] status=SubmissionStatus.PENDING public= private=
+[2026-12-25T00:49:51.5478474Z] status=SubmissionStatus.PENDING public= private=
+[2026-12-25T00:50:53.3335557Z] status=SubmissionStatus.PENDING public= private=
+[2026-12-25T00:51:54.4072387Z] status=SubmissionStatus.PENDING public= private=
+[2026-12-25T00:52:55.4461701Z] status=SubmissionStatus.PENDING public= private=
+[2026-12-25T00:53:56.4645728Z] status=SubmissionStatus.PENDING public= private=
+[2026-12-25T00:54:57.4674529Z] status=SubmissionStatus.PENDING public= private=
+[2026-12-25T00:55:58.5241658Z] status=SubmissionStatus.PENDING public= private=
+[2026-12-25T00:56:59.4972244Z] status=SubmissionStatus.PENDING public= private=
+[2026-12-25T00:58:00.5137254Z] status=SubmissionStatus.PENDING public= private=
+[2026-12-25T00:59:01.7939867Z] status=SubmissionStatus.PENDING public= private=
+[2026-12-25T01:00:02.8374960Z] status=SubmissionStatus.PENDING public= private=
+[2026-12-25T01:01:03.8949205Z] status=SubmissionStatus.PENDING public= private=
+[2026-12-25T01:02:05.5749923Z] status=SubmissionStatus.PENDING public= private=
+[2026-12-25T01:03:07.0431597Z] status=SubmissionStatus.PENDING public= private=
+[2026-12-25T01:04:08.5062117Z] status=SubmissionStatus.PENDING public= private=
+[2026-12-25T01:05:09.4888499Z] status=SubmissionStatus.PENDING public= private=
+[2026-12-25T01:06:11.1786470Z] status=SubmissionStatus.PENDING public= private=
+[2026-12-25T01:07:12.1881998Z] status=SubmissionStatus.PENDING public= private=
+[2026-12-25T01:08:13.8876619Z] status=SubmissionStatus.PENDING public= private=
+[2026-12-25T01:09:15.5701200Z] status=SubmissionStatus.PENDING public= private=
+[2026-12-25T01:10:16.5763709Z] status=SubmissionStatus.PENDING public= private=
+[2026-12-25T01:11:17.5378788Z] status=SubmissionStatus.PENDING public= private=
+[2026-12-25T01:12:19.3097247Z] status=SubmissionStatus.PENDING public= private=
+[2026-12-25T01:13:20.3304756Z] status=SubmissionStatus.PENDING public= private=
+[2026-12-25T01:14:21.3287166Z] status=SubmissionStatus.PENDING public= private=
+[2026-12-25T01:15:23.0552142Z] status=SubmissionStatus.PENDING public= private=
+[2026-12-25T01:16:24.4161152Z] status=SubmissionStatus.PENDING public= private=
+[2026-12-25T01:17:25.4563535Z] status=SubmissionStatus.PENDING public= private=
+[2026-12-25T01:18:27.1043315Z] status=SubmissionStatus.COMPLETE public=33.94667 private=
