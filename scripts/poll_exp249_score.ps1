@@ -12,7 +12,10 @@ $deadline = [DateTimeOffset]::UtcNow.AddMinutes($MaxMinutes)
 while([DateTimeOffset]::UtcNow -lt $deadline) {
   try {
     $raw = & $kaggle competitions submissions -c google-verifiable-quantum-circuit-compilation --format json 2>$null
-    $rows = (($raw -join [Environment]::NewLine) | ConvertFrom-Json)
+    $payload = ($raw -join [Environment]::NewLine)
+    $jsonStart = $payload.IndexOf('[')
+    if($jsonStart -lt 0) { throw "Kaggle returned no JSON array" }
+    $rows = ($payload.Substring($jsonStart) | ConvertFrom-Json)
     $hit = @($rows) | Where-Object { [int]$_.ref -eq $Ref } | Select-Object -First 1
     if($hit) {
       $hit | ConvertTo-Json -Depth 5 | Set-Content experiments/exp-249/submission.json -Encoding utf8
